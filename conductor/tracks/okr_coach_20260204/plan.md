@@ -18,7 +18,7 @@ Defining the coaching logic, techniques, and the interactive flow.
 - [x] Task: Define `src/workflows/okr-coach/workflow.yaml` specifying the stages: Context, Drafting, Optimization, Output de28199
 - [x] Task: Conductor - User Manual Verification 'Content & Logic Implementation' (Protocol in workflow.md)
 
-## Phase 3: Integration & Validation
+## Phase 3: Integration & Validation [checkpoint: 68389b4]
 Integrating the new workflow into the CIS suite and verifying its integrity.
 
 - [x] Task: Update `src/module-help.csv` to include the new `okr-coach` workflow 6b96ef9
