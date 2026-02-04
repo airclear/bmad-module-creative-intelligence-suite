@@ -1,0 +1,27 @@
+# Implementation Plan - OKR Coach Workflow
+
+This plan outlines the steps to implement the `okr-coach` workflow, a specialized module to guide users through the OKR setting process following professional methodologies.
+
+## Phase 1: Scaffolding & Documentation
+Setting up the directory structure and initial documentation for the new workflow.
+
+- [~] Task: Create directory structure for `src/workflows/okr-coach`
+- [ ] Task: Create `src/workflows/okr-coach/README.md` explaining the workflow's purpose and usage
+- [ ] Task: Create `src/workflows/okr-coach/template.md` for the final OKR report structure
+- [ ] Task: Conductor - User Manual Verification 'Scaffolding & Documentation' (Protocol in workflow.md)
+
+## Phase 2: Content & Logic Implementation
+Defining the coaching logic, techniques, and the interactive flow.
+
+- [ ] Task: Create `src/workflows/okr-coach/okr-methods.csv` containing OKR quality check criteria (SMART, Moonshot vs Roofshot)
+- [ ] Task: Write `src/workflows/okr-coach/instructions.md` with detailed facilitator prompts and coaching logic
+- [ ] Task: Define `src/workflows/okr-coach/workflow.yaml` specifying the stages: Context, Drafting, Optimization, Output
+- [ ] Task: Conductor - User Manual Verification 'Content & Logic Implementation' (Protocol in workflow.md)
+
+## Phase 3: Integration & Validation
+Integrating the new workflow into the CIS suite and verifying its integrity.
+
+- [ ] Task: Update `src/module-help.csv` to include the new `okr-coach` workflow
+- [ ] Task: Run project schema validation scripts to ensure `workflow.yaml` and `instructions.md` are compliant
+- [ ] Task: Perform a full manual walk-through of the `okr-coach` workflow to verify the coaching experience
+- [ ] Task: Conductor - User Manual Verification 'Integration & Validation' (Protocol in workflow.md)
