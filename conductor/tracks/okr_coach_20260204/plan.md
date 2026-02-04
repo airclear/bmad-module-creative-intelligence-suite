@@ -10,7 +10,7 @@ Setting up the directory structure and initial documentation for the new workflo
 - [x] Task: Create `src/workflows/okr-coach/template.md` for the final OKR report structure c98c931
 - [x] Task: Conductor - User Manual Verification 'Scaffolding & Documentation' (Protocol in workflow.md)
 
-## Phase 2: Content & Logic Implementation
+## Phase 2: Content & Logic Implementation [checkpoint: 7f507eb]
 Defining the coaching logic, techniques, and the interactive flow.
 
 - [x] Task: Create `src/workflows/okr-coach/okr-methods.csv` containing OKR quality check criteria (SMART, Moonshot vs Roofshot) f1bcbdd
