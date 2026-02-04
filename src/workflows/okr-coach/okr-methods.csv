@@ -1,0 +1,15 @@
+ID,Method,Description,Checklist,Tips
+SMART_KR,SMART Check,Ensure Key Results are Specific, Measurable, Achievable, Relevant, and Time-bound.,"1. Is it quantitative? (e.g., Increase by X%)
+2. Does it have a deadline?
+3. Is it a result, not a task?",Focus on outcomes (e.g. 'Launched feature X') rather than activities (e.g. 'Worked on feature X').
+MOON_SHOT,Ambition Level,Distinguish between 'Roofshots' (100% achievable) and 'Moonshots' (60-70% achievable).,"1. Is this goal slightly uncomfortable?
+2. If we reach 70%, is it still a huge win?
+3. Does it push the team beyond current capabilities?",Moonshots drive radical innovation; Roofshots ensure essential progress.
+ALIGN_STRAT,Strategic Alignment,Check if the OKR directly supports the company's top-level objectives.,"1. Can you map this to a specific strategic pillar?
+2. Does it solve a core business problem?
+3. Is it prioritized for this quarter?",If an OKR doesn't align with strategy, it may be 'busy work' regardless of quality.
+MUTUAL_EXCL,MECE Principles,Ensure KRs are Mutually Exclusive and Collectively Exhaustive (MECE).,"1. Do KRs overlap?
+2. If all KRs are met, is the Objective definitely achieved?",KRs should be the necessary and sufficient conditions for the Objective.
+VERB_NOUN,Objective Phrasing,Objectives should be phrased as 'Action Verb + What + Why'.,"1. Does it start with a strong verb?
+2. Is it qualitative and inspirational?
+3. Is the 'Why' clear?",Example: 'Dominate the mobile market to become the #1 choice for Gen Z.'
