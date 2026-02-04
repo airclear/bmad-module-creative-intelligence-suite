@@ -15,7 +15,7 @@ Defining the coaching logic, techniques, and the interactive flow.
 
 - [x] Task: Create `src/workflows/okr-coach/okr-methods.csv` containing OKR quality check criteria (SMART, Moonshot vs Roofshot) f1bcbdd
 - [x] Task: Write `src/workflows/okr-coach/instructions.md` with detailed facilitator prompts and coaching logic f79edbe
-- [ ] Task: Define `src/workflows/okr-coach/workflow.yaml` specifying the stages: Context, Drafting, Optimization, Output
+- [x] Task: Define `src/workflows/okr-coach/workflow.yaml` specifying the stages: Context, Drafting, Optimization, Output 4e531c6
 - [ ] Task: Conductor - User Manual Verification 'Content & Logic Implementation' (Protocol in workflow.md)
 
 ## Phase 3: Integration & Validation
