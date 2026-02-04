@@ -9,7 +9,7 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/bmad-code-org/bmad-module-creative-intelligence-suite.git"
+    "url": "git+https://github.com/airclear/bmad-module-creative-intelligence-suite.git"
   },
   "license": "MIT",
   "author": "Brian (BMad) Madison",
