@@ -21,7 +21,7 @@ Defining the coaching logic, techniques, and the interactive flow.
 ## Phase 3: Integration & Validation
 Integrating the new workflow into the CIS suite and verifying its integrity.
 
-- [ ] Task: Update `src/module-help.csv` to include the new `okr-coach` workflow
+- [x] Task: Update `src/module-help.csv` to include the new `okr-coach` workflow 6b96ef9
 - [ ] Task: Run project schema validation scripts to ensure `workflow.yaml` and `instructions.md` are compliant
 - [ ] Task: Perform a full manual walk-through of the `okr-coach` workflow to verify the coaching experience
 - [ ] Task: Conductor - User Manual Verification 'Integration & Validation' (Protocol in workflow.md)
