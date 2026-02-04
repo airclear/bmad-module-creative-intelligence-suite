@@ -23,5 +23,5 @@ Integrating the new workflow into the CIS suite and verifying its integrity.
 
 - [x] Task: Update `src/module-help.csv` to include the new `okr-coach` workflow 6b96ef9
 - [x] Task: Run project schema validation scripts to ensure `workflow.yaml` and `instructions.md` are compliant 8108d9d
-- [ ] Task: Perform a full manual walk-through of the `okr-coach` workflow to verify the coaching experience
-- [ ] Task: Conductor - User Manual Verification 'Integration & Validation' (Protocol in workflow.md)
+- [x] Task: Perform a full manual walk-through of the `okr-coach` workflow to verify the coaching experience [manual verified]
+- [x] Task: Conductor - User Manual Verification 'Integration & Validation' (Protocol in workflow.md)
