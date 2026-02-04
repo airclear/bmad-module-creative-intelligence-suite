@@ -1,0 +1,45 @@
+name: okr-coach
+description: A professional coaching workflow for setting ambitious and aligned OKRs.
+version: 1.0.0
+
+stages:
+  - id: context
+    name: Context Setting
+    description: Gather background information on the quarter, role, and strategy.
+    prompts:
+      - Ask for the current quarter.
+      - Ask for the user's role and responsibilities.
+      - Ask for the company's business strategy for this period.
+    next: drafting
+
+  - id: drafting
+    name: Interactive Drafting
+    description: Guide the user through writing qualitative Objectives and quantitative Key Results.
+    methods:
+      - VERB_NOUN
+      - SMART_KR
+    prompts:
+      - Guide the user to define one inspirational Objective.
+      - Guide the user to define 2-3 measurable Key Results for that Objective.
+    next: optimization
+
+  - id: optimization
+    name: Optimization & Alignment
+    description: Stress-test the OKRs for alignment, quality, and ambition.
+    methods:
+      - ALIGN_STRAT
+      - MOON_SHOT
+      - MUTUAL_EXCL
+    prompts:
+      - Validate vertical alignment with the business strategy.
+      - Assess the ambition level (Moonshot vs Roofshot).
+      - Identify required resources and potential obstacles.
+    next: output
+
+  - id: output
+    name: Final Output
+    description: Generate the final OKR report using the template.
+    template: template.md
+    actions:
+      - generate_report
+      - save_to_history
