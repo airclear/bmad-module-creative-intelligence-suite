@@ -2,7 +2,7 @@
 
 This plan outlines the steps to implement the `okr-coach` workflow, a specialized module to guide users through the OKR setting process following professional methodologies.
 
-## Phase 1: Scaffolding & Documentation
+## Phase 1: Scaffolding & Documentation [checkpoint: bfbf56b]
 Setting up the directory structure and initial documentation for the new workflow.
 
 - [x] Task: Create directory structure for `src/workflows/okr-coach` 399485a
