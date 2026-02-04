@@ -1,45 +1,62 @@
-name: okr-coach
-description: A professional coaching workflow for setting ambitious and aligned OKRs.
-version: 1.0.0
+# OKR Coach Workflow Configuration
+name: "okr-coach"
+description: "A professional coaching workflow for setting ambitious and aligned OKRs."
+author: "BMad"
 
+# Critical variables load from config_source
+config_source: "{project-root}/_bmad/cis/config.yaml"
+output_folder: "{config_source}:output_folder"
+user_name: "{config_source}:user_name"
+communication_language: "{config_source}:communication_language"
+date: system-generated
+
+# Module path and component files
+installed_path: "{project-root}/_bmad/cis/workflows/okr-coach"
+template: "{installed_path}/template.md"
+instructions: "{installed_path}/instructions.md"
+
+# Required Data Files
+okr_methods: "{installed_path}/okr-methods.csv"
+
+# Output configuration
+default_output_file: "{output_folder}/okr-coach-{{date}}.md"
+
+standalone: true
+
+web_bundle:
+  name: "okr-coach"
+  description: "A professional coaching workflow for setting ambitious and aligned OKRs."
+  author: "BMad"
+  instructions: "_bmad/cis/workflows/okr-coach/instructions.md"
+  template: "_bmad/cis/workflows/okr-coach/template.md"
+  web_bundle_files:
+    - "_bmad/cis/workflows/okr-coach/instructions.md"
+    - "_bmad/cis/workflows/okr-coach/template.md"
+    - "_bmad/cis/workflows/okr-coach/okr-methods.csv"
+
+# Legacy/internal stages structure (if still needed by some components)
 stages:
   - id: context
     name: Context Setting
-    description: Gather background information on the quarter, role, and strategy.
     prompts:
       - Ask for the current quarter.
       - Ask for the user's role and responsibilities.
       - Ask for the company's business strategy for this period.
     next: drafting
-
   - id: drafting
     name: Interactive Drafting
-    description: Guide the user through writing qualitative Objectives and quantitative Key Results.
-    methods:
-      - VERB_NOUN
-      - SMART_KR
+    methods: [VERB_NOUN, SMART_KR]
     prompts:
       - Guide the user to define one inspirational Objective.
-      - Guide the user to define 2-3 measurable Key Results for that Objective.
+      - Guide the user to define 2-3 measurable Key Results.
     next: optimization
-
   - id: optimization
     name: Optimization & Alignment
-    description: Stress-test the OKRs for alignment, quality, and ambition.
-    methods:
-      - ALIGN_STRAT
-      - MOON_SHOT
-      - MUTUAL_EXCL
+    methods: [ALIGN_STRAT, MOON_SHOT, MUTUAL_EXCL]
     prompts:
-      - Validate vertical alignment with the business strategy.
-      - Assess the ambition level (Moonshot vs Roofshot).
-      - Identify required resources and potential obstacles.
+      - Validate vertical alignment.
+      - Assess ambition level.
     next: output
-
   - id: output
     name: Final Output
-    description: Generate the final OKR report using the template.
     template: template.md
-    actions:
-      - generate_report
-      - save_to_history
