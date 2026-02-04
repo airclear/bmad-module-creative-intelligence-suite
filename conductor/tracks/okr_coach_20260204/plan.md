@@ -14,7 +14,7 @@ Setting up the directory structure and initial documentation for the new workflo
 Defining the coaching logic, techniques, and the interactive flow.
 
 - [x] Task: Create `src/workflows/okr-coach/okr-methods.csv` containing OKR quality check criteria (SMART, Moonshot vs Roofshot) f1bcbdd
-- [ ] Task: Write `src/workflows/okr-coach/instructions.md` with detailed facilitator prompts and coaching logic
+- [x] Task: Write `src/workflows/okr-coach/instructions.md` with detailed facilitator prompts and coaching logic f79edbe
 - [ ] Task: Define `src/workflows/okr-coach/workflow.yaml` specifying the stages: Context, Drafting, Optimization, Output
 - [ ] Task: Conductor - User Manual Verification 'Content & Logic Implementation' (Protocol in workflow.md)
 
