@@ -6,7 +6,7 @@ This plan outlines the steps to implement the `okr-coach` workflow, a specialize
 Setting up the directory structure and initial documentation for the new workflow.
 
 - [x] Task: Create directory structure for `src/workflows/okr-coach` 399485a
-- [ ] Task: Create `src/workflows/okr-coach/README.md` explaining the workflow's purpose and usage
+- [x] Task: Create `src/workflows/okr-coach/README.md` explaining the workflow's purpose and usage bfd052c
 - [ ] Task: Create `src/workflows/okr-coach/template.md` for the final OKR report structure
 - [ ] Task: Conductor - User Manual Verification 'Scaffolding & Documentation' (Protocol in workflow.md)
 
